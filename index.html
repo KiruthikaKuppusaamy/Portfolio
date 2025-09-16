@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kiruthika Kuppusaamy — Portfolio</title>
+    <meta name="description" content="Portfolio of Kiruthika Kuppusaamy: projects, experience, and contact.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">▲</span>
+          <span class="brand-text">Kiruthika Kuppusaamy</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button id="themeToggle" class="icon-btn" aria-pressed="false" aria-label="Toggle dark mode">🌓</button>
+          <button id="navToggle" class="hamburger" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+          <ul id="navMenu" class="nav-menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title">Hi, I’m <span class="accent">Kiruthika Kuppusaamy</span>.</h1>
+          <p class="subtitle">I build fast, accessible, and delightful web experiences.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="C:\Users\User\Desktop\portfolio\me.webp" width="320" height="320" alt="Portrait of Kiruthika Kuppusaamy" loading="eager"/>
+        </figure>
+      </section>
+
+      <section id="about" class="section container" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>
+          A passionate baseball fan blog celebrating America's favorite pastime.
+        </p>
+      </section>
+
+      <section id="skills" class="section container" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <ul class="chip-list" role="list">
+          <li class="chip">HTML</li>
+          <li class="chip">CSS</li>
+          <li class="chip">JavaScript</li>
+          <li class="chip">TypeScript</li>
+          <li class="chip">React</li>
+          <li class="chip">Node.js</li>
+          <li class="chip">Accessibility (a11y)</li>
+          <li class="chip">Performance</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section container" aria-labelledby="projects-title">
+        <div class="section-head">
+          <h2 id="projects-title">Projects</h2>
+          <div class="filters">
+            <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="other">Other</button>
+          </div>
+        </div>
+        <div id="projectsGrid" class="grid"></div>
+      </section>
+
+      <section id="experience" class="section container" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <ul class="timeline" role="list">
+          <li>
+            <div class="time">2023 — Present</div>
+            <div class="entry">
+              <h3>Frontend Engineer · Acme Corp</h3>
+              <p>Built component libraries and improved performance by 30%.</p>
+            </div>
+          </li>
+          <li>
+            <div class="time">2021 — 2023</div>
+            <div class="entry">
+              <h3>Web Developer · Studio XYZ</h3>
+              <p>Delivered responsive websites and design systems for clients.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section container" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>Have a project in mind or just want to say hi?</p>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:you@example.com">Email Me</a>
+          <a class="btn" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Kiruthika Kuppusaamy. All rights reserved.</p>
+        <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
+
+
